@@ -1,0 +1,11 @@
+doctype html
+html
+  head
+    title= name
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    h1 Friend Details
+    p Name: #{name}
+    p Lateness Count: #{latenessCount}
+    p Total Minutes Late: #{totalMinutesLate}
+    a(href="/") Back

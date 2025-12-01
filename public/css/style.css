@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+  background: #ffffff;
+  padding: 20px;
+}
+header {
+  display: block;
+  margin-bottom: 20px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+h1, h2 {
+  color: #333;
+}
+
+form input, button {
+  margin: 5px;
+  padding: 5px;
+}
+
+button {
+  cursor: pointer;
+  background: #fb018b;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+}
+
+#messages {
+  margin-top: 20px;
+  font-weight: bold;
+  color:  #fb018b;
+}

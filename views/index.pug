@@ -1,0 +1,47 @@
+doctype html
+html
+  head
+    title Friends App
+    link(rel="stylesheet", href="/css/style.css")
+    script(src="/js/friends.js", defer)
+  head
+    h1 The Girls Lateness Tracker
+
+     img(src="/image/GPic-2.JPG" alt="Group Picture" width="500")  
+    section#createFriend
+      h2 Add New Friend
+      form#addFriendForm
+        input(type="text", id="name", placeholder="Name", required)
+        input(type="number", id="latenessCount", placeholder="Lateness Count", required)
+        input(type="number", id="totalMinutesLate", placeholder="Total Minutes Late", required)
+        button(type="submit") Add Friend
+
+    hr
+
+    section#allFriends
+      h2 Current Friends
+      ul#friendsList
+        each friend in friends
+          li(data-id=friend._id)= `${friend.name} – Late ${friend.latenessCount} times` - `Total Minutes Late: ${friend.totalMinutesLate}`
+
+    hr
+
+    section#updateFriend
+      h2 Update Friend
+      form#updateFriendForm
+        input(type="text", id="updateId", placeholder="Name", required)
+        input(type="number", id="updateLatenessCount", placeholder="New Lateness Count", required)
+        input(type="number", id="updateTotalMinutesLate", placeholder="New Total Minutes Late", required)
+        button(type="submit") Update Friend
+
+    hr
+
+    section#deleteFriend
+      h2 Delete Friend
+      form#deleteFriendForm
+        input(type="text", id="deleteName", placeholder="Name", required)
+        button(type="submit") Delete Friend
+
+    hr
+
+    div#messages
